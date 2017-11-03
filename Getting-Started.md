@@ -10,7 +10,7 @@ Next you will need to install all dependencies which can be run with:
 
 You will also need to install all Flow definitions as well by running this command:
 
-```npm run flow-typed```
+```npm run flow-typed install```
 
 # 3. Run the development server
 Run the following command to start the development server:
