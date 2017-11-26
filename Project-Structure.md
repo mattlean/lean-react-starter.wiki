@@ -1,6 +1,9 @@
 # src/script.jsx
 Primary entry point for the application's JavaScript.
 
+# src/index.ejs
+Primary entry point for the application's HTML.
+
 # src/style.scss
 Primary entry point for the application's styles.
 
