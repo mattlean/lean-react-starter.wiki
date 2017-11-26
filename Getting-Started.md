@@ -3,8 +3,8 @@ First, of course, you'll need to download the project. If you're using the termi
 
 ```git clone https://github.com/IsaacLean/lean-react-starter.git```
 
-# 2. Install all dependencies
-Next you will need to install all dependencies which can be run with:
+# 2. Setup all dependencies
+Next you will need to download and install all dependencies which can be run with:
 
 ```npm install```
 
@@ -18,7 +18,7 @@ Run the following command to start the development server:
 ```npm start```
 
 # 4. Develop!
-Start developing in the ```src``` directory.
+Start developing in the ```src``` directory!
 
 # 5. Build for production
 When you want to make a build for production, simply run:
