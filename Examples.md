@@ -5,6 +5,12 @@
 
 Renders a simple React component that displays text. [Based off the React docs Hello World example.](https://reactjs.org/docs/hello-world.html)
 
+# Routing
+* Source: ```src/components/App.jsx```
+* URI: ```*```
+
+Showcases how routing is done with React Router.
+
 # Image
 * Source: ```src/components/Image.jsx```
 * URI: ```/image```
