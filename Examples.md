@@ -9,7 +9,7 @@ Renders a simple React component that displays text. [Based off the React docs H
 * Source: ```src/components/App.jsx```
 * URI: ```*```
 
-Demonstrates how routing is done with React Router.
+Demonstrates how basic routing is done with React Router.
 
 # Image
 * Source: ```src/components/Image.jsx```
