@@ -17,6 +17,8 @@ Run the following command to start the development server:
 
 ```npm start```
 
+You can now view the application at [http://localhost:8080](http://localhost:8080).
+
 # 4. Develop!
 Start developing in the ```src``` directory!
 
