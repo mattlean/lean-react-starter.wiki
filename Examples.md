@@ -1,7 +1,7 @@
 # Hello World
 * Source: ```src/components/HelloWorld.jsx```
 * Test: ```src/components/__tests__/HelloWorld.jsx```
-* URI: ```/hello_world```
+* URI: ```/hello-world```
 
 Renders a simple React component that displays text. [Based off the React docs Hello World example.](https://reactjs.org/docs/hello-world.html)
 
@@ -20,7 +20,7 @@ Renders a simple React component that displays an image. Mainly demonstrates how
 # Bootstrap Starter Template
 * Source: ```src/components/BSStarterTemplate.jsx```
 * Test: ```src/components/__tests__/BSStarterTemplate.jsx```
-* URI: ```/bootstrap_starter_template```
+* URI: ```/bootstrap-starter-template```
 
 Demonstrates React components utilizing Bootstrap. [Based off the Bootstrap starter template.](http://getbootstrap.com/docs/4.0/examples/starter-template)
 
