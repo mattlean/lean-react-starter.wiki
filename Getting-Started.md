@@ -27,8 +27,4 @@ When you want to make a build for production, simply run:
 
 ```npm run build```
 
-When the build process successfully completes, the production build will be found in the ```build``` directory. You can preview the production build with:
-
-```npm run preview```
-
-You can now view the production version of the application at [http://localhost:9001](http://localhost:9001).
+When the build process successfully completes, the production build will be found in the ```build``` directory.
